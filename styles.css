@@ -1,0 +1,147 @@
+ html {
+   scroll-behavior: smooth;
+ }
+
+ @keyframes introAnim {
+   0% {
+     opacity: 0;
+     transform: scale(0.8);
+     letter-spacing: 0.3em;
+   }
+
+   50% {
+     opacity: 1;
+     transform: scale(1.05);
+     letter-spacing: 0.15em;
+   }
+
+   100% {
+     opacity: 1;
+     transform: scale(1);
+     letter-spacing: 0;
+   }
+ }
+
+ .animate-intro {
+   animation: introAnim 1.8s ease-out forwards;
+ }
+
+ .section-hidden {
+   opacity: 0;
+ }
+
+
+
+
+ /* ===== Floating Image Animation ===== */
+@keyframes floatY {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.float {
+  animation: floatY 4s ease-in-out infinite;
+  will-change: transform;
+}
+
+
+
+
+ /*animation*/
+
+
+
+ @keyframes centerPop {
+   0% {
+     opacity: 0;
+     transform: translateY(200px) scale(0.3);
+   }
+
+   60% {
+     opacity: 1;
+     transform: translateY(-20px) scale(1.05);
+   }
+
+   100% {
+     opacity: 1;
+     transform: translateY(0) scale(1);
+   }
+ }
+
+ .animate-center-pop {
+   animation: centerPop 1.6s cubic-bezier(0.16, 1, 0.3, 1);
+   transform-origin: center center;
+ }
+
+
+
+ /*responsive for mobile*/
+
+ .nav-link,
+ .icon-link {
+  padding: 6px 10px;
+   border-radius: 6px;
+   border: 1px solid transparent;
+   transition: all 0.3s ease;
+ }
+
+ .nav-link:hover,
+ .icon-link:hover {
+   border-color: #f41414;
+   transform: scale(1.1);
+ }
+
+ @keyframes typeDelete {
+   0% {
+     width: 0
+   }
+
+   40% {
+     width: 100%
+   }
+
+   60% {
+     width: 100%
+   }
+
+   100% {
+     width: 0
+   }
+ }
+
+ .animate-type {
+   overflow: hidden;
+   white-space: nowrap;
+   width: 0;
+   animation: typeDelete 8s steps(20) infinite;
+ }
+
+
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+
+

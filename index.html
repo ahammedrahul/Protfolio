@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahul Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        .saas-card {
+             background: black;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        }
+        .saas-card:hover {
+            transform: translateY(-5px);
+            border-color: #22c55e;
+            box-shadow: 0 20px 40px rgba(51, 50, 50, 0.93);
+        }
+        .btn {
+            background: #22c55e;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: .3s;
+        }
+        .btn:hover {
+            background: #16a34a;
+            transform: scale(1.05);
+        }
+
+        .skill-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 2rem;
+    padding: 1px;
+    background: linear-gradient(120deg, transparent, #22c55e, transparent);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: 0.4s;
+}
+.skill-card:hover::before {
+    opacity: 1;
+}
+    </style>
+</head>
+
+<body class="bg-black text-white font-sans bg-[radial-gradient(circle_at_top,rgba(34,197,94,0.05),transparent_40%)]">
+
+    <div id="intro" class="fixed inset-0 flex items-center justify-center 
+bg-black text-4xl font-black z-50 
+bg-[radial-gradient(circle_at_center,rgba(34,197,94,0.1),transparent_70%)]">
+
+    <span class="text-green-500 animate-pulse tracking-widest">
+        Welcome
+    </span>
+
+</div>
+
+<header class="sticky top-0 z-50 transition-all duration-300 border-b border-slate-800 bg-black/80 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-6 py-3 md:py-5">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+
+            <!-- LOGO -->
+            <div class="flex justify-center md:justify-start">
+                <h1 class="font-black text-xl tracking-tighter hover:scale-105 transition-transform cursor-default">
+                    RAHUL <span class="text-green-600 italic font-medium">AHAMMED</span>
+                </h1>
+            </div>
+
+            <!-- DESKTOP NAV -->
+            <nav class="hidden md:flex items-center gap-8 text-[11px] font-black tracking-widest text-slate-500 uppercase">
+
+                <a href="#home" class="hover:text-green-600 transition-colors relative group">Home</a>
+
+                <a href="#education" class="hover:text-green-600 transition-colors relative group">
+                    Education
+                </a>
+
+                <a href="#projects" class="hover:text-green-600 transition-colors relative group">Projects</a>
+
+                <a href="#skills" class="hover:text-green-600 transition-colors relative group">Skills</a>
+
+                <a href="#Certificate" class="hover:text-green-600 transition-colors relative group">Certificates</a>
+
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-slate-900 text-white hover:bg-green-600 transition-all">
+                    Contact
+                </a>
+            </nav>
+
+            <!-- MOBILE NAV -->
+            <nav class="flex md:hidden justify-around items-center pt-2 border-t border-slate-100 text-slate-400">
+
+                <a href="#home" class="flex flex-col items-center gap-1 p-2">
+                    <i class="ri-home-5-line text-xl"></i>
+                </a>
+
+                <a href="#education" class="flex flex-col items-center gap-1 p-2">
+                    <i class="ri-book-open-line text-xl"></i>
+                </a>
+
+                <a href="#projects" class="flex flex-col items-center gap-1 p-2">
+                    <i class="ri-stack-line text-xl"></i>
+                </a>
+
+                <a href="#skills" class="flex flex-col items-center gap-1 p-2">
+                    <i class="ri-flashlight-line text-xl"></i>
+                </a>
+
+                <a href="#Certificate" class="flex flex-col items-center gap-1 p-2">
+                    <i class="ri-award-line text-xl"></i>
+                </a>
+
+                <a href="#contact" class="flex flex-col items-center gap-1 p-2">
+                    <i class="ri-chat-3-line text-xl"></i>
+                </a>
+
+            </nav>
+
+        </div>
+    </div>
+</header>
+<section id="home" class="relative max-w-7xl mx-auto px-6 pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden">
+
+    <!-- Background Glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] 
+    bg-green-500/10 blur-[120px] rounded-full -z-10"></div>
+
+    <div class="flex flex-col lg:flex-row items-center justify-between gap-16">
+
+        <!-- LEFT CONTENT -->
+        <div class="flex-1 text-center lg:text-left">
+
+            <!-- 👋 Intro -->
+            <p class="text-green-400 mb-4 text-sm tracking-wider">
+                👋 Hello, I'm
+            </p>
+
+            <!-- Name -->
+            <h1 class="text-4xl sm:text-5xl lg:text-7xl font-black leading-tight mb-4 text-white">
+                Rahul Ahammed
+            </h1>
+
+            <!-- Typing Animation -->
+            <h2 class="text-xl sm:text-2xl lg:text-3xl font-semibold text-green-400 mb-6">
+                <span id="typing"></span><span class="animate-pulse">|</span>
+            </h2>
+
+            <!-- Description -->
+            <p class="text-slate-400 text-lg md:text-xl max-w-lg font-medium leading-relaxed mb-10 mx-auto lg:mx-0">
+                Crafting high-performance <span class="text-white font-bold">Full Stack</span> 
+                experiences with modern technologies like React, Node & PHP.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 mb-10">
+
+                <a href="certifi/RAHUl.pdf" class="px-6 py-3 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 
+                text-black font-bold shadow-lg hover:scale-105 transition duration-300">
+                    Download Resume
+                </a>
+
+                <a href="#projects" class="px-6 py-3 rounded-xl border border-slate-700 
+                text-white hover:border-green-500 hover:text-green-400 transition duration-300">
+                    View Projects
+                </a>
+
+            </div>
+
+            <!-- Socials -->
+            <div class="flex justify-center lg:justify-start gap-6 mt-6 text-xl text-slate-400">
+
+                <a href="#" class="hover:text-white hover:scale-125 transition">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="#" class="hover:text-blue-500 hover:scale-125 transition">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+                <a href="#" class="hover:text-pink-500 hover:scale-125 transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="flex-1 flex justify-center lg:justify-end relative">
+
+            <div class="absolute w-80 h-80 bg-green-500/20 blur-[100px] rounded-full"></div>
+
+            <img src="projee/profiile.jpeg"
+                class="relative w-72 sm:w-96 rounded-[2rem] border border-slate-800 
+                shadow-[0_0_40px_rgba(0,0,0,0.6)] 
+                hover:scale-105 hover:-translate-y-2 
+                transition-all duration-500">
+        </div>
+
+    </div>
+</section>
+
+
+<section id="education" class="relative max-w-7xl mx-auto px-6 py-24 overflow-hidden">
+
+    <!-- Background Glow -->
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(34,197,94,0.08)_0%,transparent_70%)] -z-10"></div>
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+        <p class="text-green-400 tracking-[0.3em] text-xs uppercase mb-4">Academic Journey</p>
+        <h2 class="text-5xl md:text-6xl font-black text-white">Education</h2>
+    </div>
+
+    <!-- Timeline -->
+    <div class="relative">
+
+        <!-- Vertical Line -->
+        <div class="absolute left-1/2 top-0 h-full w-[2px] bg-green-500/30 -translate-x-1/2"></div>
+
+        <!-- ITEM 1 -->
+        <div class="edu-item opacity-0 translate-y-10 transition-all duration-700 relative flex flex-col md:flex-row items-center justify-between mb-16">
+
+            <!-- LEFT -->
+            <div class="w-full md:w-1/2 text-right pr-8">
+                <p class="text-green-400 text-sm mb-2">2023 — Present</p>
+                <h3 class="text-xl font-bold text-white">B.Tech Computer Science</h3>
+                <p class="text-slate-400">Lovely Professional University</p>
+            </div>
+
+            <!-- DOT -->
+            <div class="w-6 h-6 bg-green-500 rounded-full border-4 border-black z-10 shadow-[0_0_20px_rgba(34,197,94,0.6)]"></div>
+
+            <!-- RIGHT CARD -->
+            <div class="w-full md:w-1/2 pl-8 mt-6 md:mt-0">
+                <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-6 rounded-2xl 
+                hover:scale-105 transition duration-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.2)]">
+                    <p class="text-slate-300">
+                        Pursuing B.Tech with focus on Full Stack Development and Android development.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="edu-item opacity-0 translate-y-10 transition-all duration-700 relative flex flex-col md:flex-row-reverse items-center justify-between mb-16">
+
+            <!-- RIGHT TEXT -->
+            <div class="w-full md:w-1/2 text-left pl-8">
+                <p class="text-green-400 text-sm mb-2">2022 — 2023</p>
+                <h3 class="text-xl font-bold text-white">Senior Secondary (12th)</h3>
+                <p class="text-slate-400">Science Stream</p>
+            </div>
+
+            <!-- DOT -->
+            <div class="w-6 h-6 bg-green-500 rounded-full border-4 border-black z-10 shadow-[0_0_20px_rgba(34,197,94,0.6)]"></div>
+
+            <!-- LEFT CARD -->
+            <div class="w-full md:w-1/2 pr-8 mt-6 md:mt-0">
+                <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-6 rounded-2xl 
+                hover:scale-105 transition duration-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.2)]">
+                    <p class="text-slate-300">
+                        Completed higher secondary education From NCI.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="edu-item opacity-0 translate-y-10 transition-all duration-700 relative flex flex-col md:flex-row items-center justify-between">
+
+            <!-- LEFT -->
+            <div class="w-full md:w-1/2 text-right pr-8">
+                <p class="text-green-400 text-sm mb-2">2021</p>
+                <h3 class="text-xl font-bold text-white">Secondary Education (10th)</h3>
+                <p class="text-slate-400">Schooling</p>
+            </div>
+
+            <!-- DOT -->
+            <div class="w-6 h-6 bg-green-500 rounded-full border-4 border-black z-10 shadow-[0_0_20px_rgba(34,197,94,0.6)]"></div>
+
+            <!-- RIGHT CARD -->
+            <div class="w-full md:w-1/2 pl-8 mt-6 md:mt-0">
+                <div class="bg-white/5 backdrop-blur-xl border border-white/10 p-6 rounded-2xl 
+                hover:scale-105 transition duration-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.2)]">
+                    <p class="text-slate-300">
+                        Complete secondary Education from SPHSS.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills" class="relative max-w-7xl mx-auto px-6 py-24 overflow-hidden">
+
+    <!-- Background Glow -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full 
+    bg-[radial-gradient(circle_at_center,rgba(34,197,94,0.05)_0%,transparent_70%)] -z-10"></div>
+
+    <div class="text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-black tracking-tighter text-white">
+            Technical <span class="text-green-600 italic">Arsenal</span>
+        </h2>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap justify-center gap-3 mt-10">
+            <button onclick="filterSkills('all')" 
+            class="skill-tab active px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.2em] 
+            rounded-full border border-slate-700 text-white transition-all hover:bg-green-500 hover:text-black">All</button>
+
+            <button onclick="filterSkills('fullstack')" 
+            class="skill-tab px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.2em] 
+            rounded-full border border-slate-700 text-white transition-all hover:bg-green-500 hover:text-black">Fullstack</button>
+
+            <button onclick="filterSkills('programmer')" 
+            class="skill-tab px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.2em] 
+            rounded-full border border-slate-700 text-white transition-all hover:bg-green-500 hover:text-black">Programmer</button>
+
+            <button onclick="filterSkills('android')" 
+            class="skill-tab px-6 py-2.5 text-[10px] font-black uppercase tracking-[0.2em] 
+            rounded-full border border-slate-700 text-white transition-all hover:bg-green-500 hover:text-black">Android</button>
+        </div>
+    </div>
+
+    <!-- Skills Grid -->
+    <div id="skills-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4 lg:gap-6">
+
+        <!-- Skill Card -->
+        <!-- Repeat this block for each skill -->
+        
+        <!-- HTML -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="fullstack">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-html5-fill text-orange-500 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                HTML5
+            </p>
+        </div>
+
+        <!-- React -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="fullstack">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-reactjs-fill text-cyan-400 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                React.js
+            </p>
+        </div>
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+hover:border-cyan-400 hover:shadow-[0_0_30px_rgba(34,211,238,0.4)] overflow-hidden" data-category="fullstack">
+
+    <!-- Neon Glow -->
+    <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+    bg-cyan-400/10 blur-xl"></div>
+
+    <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+    bg-slate-900 group-hover:bg-cyan-400/10 
+    group-hover:scale-110 group-hover:-rotate-6 transition-all duration-500">
+        <i class="ri-windy-fill text-cyan-400 text-4xl"></i>
+    </div>
+
+    <p class="font-bold text-white tracking-tight group-hover:text-cyan-400 transition">
+        Tailwind CSS
+    </p>
+</div>
+
+
+
+        <!-- Node -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="fullstack">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-nodejs-fill text-green-500 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                Node.js
+            </p>
+        </div>
+
+        <!-- Mongo -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="fullstack">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-database-2-line text-blue-500 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                MongoDB / SQL
+            </p>
+        </div>
+
+        <!-- Java -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="programmer">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-java-line text-red-600 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                Java
+            </p>
+        </div>
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+hover:border-indigo-500 hover:shadow-[0_0_25px_rgba(99,102,241,0.3)] overflow-hidden" data-category="fullstack">
+
+    <!-- Glow -->
+    <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+    bg-gradient-to-br from-indigo-500/10 via-transparent to-indigo-500/10 blur-xl"></div>
+
+    <!-- Icon -->
+    <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+    bg-slate-900 group-hover:bg-indigo-500/10 
+    group-hover:scale-110 transition-all duration-500 animate-pulse">
+        <i class="ri-code-s-slash-line text-indigo-400 text-4xl"></i>
+    </div>
+
+    <p class="font-bold text-white tracking-tight group-hover:text-indigo-400 transition">
+        PHP
+    </p>
+</div>
+
+<div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+hover:border-blue-500 hover:shadow-[0_0_25px_rgba(59,130,246,0.3)] overflow-hidden" data-category="fullstack">
+
+    <!-- Shine Effect -->
+    <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+    bg-gradient-to-r from-transparent via-white/10 to-transparent animate-[shine_1.5s_linear]"></div>
+
+    <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+    bg-slate-900 group-hover:bg-blue-500/10 
+    group-hover:scale-110 transition-all duration-500">
+        <i class="ri-css3-fill text-blue-400 text-4xl"></i>
+    </div>
+
+    <p class="font-bold text-white tracking-tight group-hover:text-blue-400 transition">
+        CSS3
+    </p>
+</div>
+        <!-- C++ -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="programmer">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-code-box-line text-blue-600 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                C++ / C
+            </p>
+        </div>
+
+        <!-- Python -->
+      <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="programmer">
+
+    <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+    bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+    <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+    bg-slate-900 group-hover:bg-green-500/10 
+    group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+        
+        <!-- FIXED ICON -->
+        <i class="fa-brands fa-python text-yellow-500 text-4xl"></i>
+
+    </div>
+
+    <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+        Python
+    </p>
+</div>
+
+        <!-- JavaScript -->
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+        transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+        hover:border-green-500 hover:shadow-[0_0_25px_rgba(34,197,94,0.25)] overflow-hidden" data-category="programmer fullstack">
+
+            <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+            bg-gradient-to-br from-green-500/10 via-transparent to-green-500/10 blur-xl"></div>
+
+            <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+            bg-slate-900 group-hover:bg-green-500/10 
+            group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                <i class="ri-javascript-fill text-yellow-400 text-4xl"></i>
+            </div>
+
+            <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+                JavaScript
+            </p>
+        </div>
+        <div class="skill-card group relative p-5 rounded-[2rem] text-center bg-black border border-slate-800 
+transition-all duration-500 hover:-translate-y-3 hover:scale-105 
+hover:border-green-400 hover:shadow-[0_0_25px_rgba(34,197,94,0.4)] overflow-hidden" data-category="android">
+
+    <!-- Android Glow -->
+    <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition duration-500 
+    bg-green-400/10 blur-xl"></div>
+
+    <div class="inline-flex items-center justify-center w-16 h-16 mb-3 rounded-2xl 
+    bg-slate-900 group-hover:bg-green-400/10 
+    group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
+        <i class="ri-android-fill text-green-400 text-4xl"></i>
+    </div>
+
+    <p class="font-bold text-white tracking-tight group-hover:text-green-400 transition">
+        Kotlin
+    </p>
+</div>
+
+    </div>
+</section>
+
+
+
+    <section id="projects" class="max-w-7xl mx-auto px-6 py-32">
+        <div class="text-center mb-16">
+           <h2 class="text-5xl font-black tracking-tighter mb-4 text-white">Engineering <span class="text-green-600 italic">Impact</span></h2>
+            <p class="text-slate-500 font-medium">Small experiments, significant logic.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="saas-card p-8 rounded-[2rem] group">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center text-green-600"><i class="ri-gamepad-line text-2xl"></i></div>
+                    <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Logic Game</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Random Guess</h3>
+                <p class="text-slate-500 text-sm mb-6">Sleek JavaScript challenge featuring dynamic difficulty scaling.</p>
+                <div class="flex gap-3">
+                    <a href="https://ahammedrahul.github.io/Random/" class="flex-1 text-center py-2 bg-green-600 text-white font-bold rounded-lg text-xs">LIVE DEMO</a>
+                    <a href="https://github.com/ahammedrahul/Random.git" class="px-3 py-2 bg-slate-50 rounded-lg border border-slate-100"><i class="ri-github-line"></i></a>
+                </div>
+            </div>
+            <div class="saas-card p-8 rounded-[2rem] group">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-500"><i class="ri-health-book-line text-2xl"></i></div>
+                    <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Movie Tool</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Moviemint</h3>
+                <p class="text-slate-500 text-sm mb-6">A movie booking application.</p>
+                <div class="flex gap-3">
+                    <a href="https://moviemint-steel.vercel.app/" class="flex-1 text-center py-2 bg-blue-600 text-white font-bold rounded-lg text-xs">OPEN TOOL</a>
+                    <a href="#" class="px-3 py-2 bg-slate-50 rounded-lg border border-slate-100"><i class="ri-github-line"></i></a>
+                </div>
+            </div>
+            <div class="saas-card p-8 rounded-[2rem] group">
+                <div class="flex items-center justify-between mb-6">
+                    <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center text-purple-500"><i class="ri-list-check-3 text-2xl"></i></div>
+                    <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Productivity</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Task_R</h3>
+                <p class="text-slate-500 text-sm mb-6">Task manager featuring the "Thanos Snap" JS animation.</p>
+                <div class="flex gap-3">
+                    <a href="https://ahammedrahul.github.io/TODO/" class="flex-1 text-center py-2 bg-purple-600 text-white font-bold rounded-lg text-xs">TEST SNAP</a>
+                    <a href="https://github.com/ahammedrahul/TODO.git" class="px-3 py-2 bg-slate-50 rounded-lg border border-slate-100"><i class="ri-github-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+
+</section>
+    <section id="Certificate" class="max-w-7xl mx-auto px-6 py-32 bg-black rounded-[3rem] border border-slate-800">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-black tracking-tighter text-white">Certificates </h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="saas-card p-8 rounded-[2.5rem] relative overflow-hidden">
+                <h3 class="font-bold text-lg mb-1">Full Stack Dev</h3>
+                <p class="text-slate-400 text-[10px] font-bold uppercase mb-6">Udemy • 2024</p>
+                <button class="w-full py-3 bg-slate-900 text-white rounded-xl font-bold text-xs view-cert" data-img="certifi/udemy.png">PREVIEW</button>
+            </div>
+            <div class="saas-card p-8 rounded-[2.5rem] relative overflow-hidden">
+                <h3 class="font-bold text-lg mb-1">Cloud Computing</h3>
+                <p class="text-slate-400 text-[10px] font-bold uppercase mb-6">NPTEL • 2025</p>
+                <button class="w-full py-3 bg-slate-900 text-white rounded-xl font-bold text-xs view-cert" data-img="certifi/nptel.jpg">PREVIEW</button>
+            </div>
+            <div class="saas-card p-8 rounded-[2.5rem] relative overflow-hidden">
+                <h3 class="font-bold text-lg mb-1">Java Maestro</h3>
+                <p class="text-slate-400 text-[10px] font-bold uppercase mb-6">LPU • 2025</p>
+                <button class="w-full py-3 bg-slate-900 text-white rounded-xl font-bold text-xs view-cert" data-img="certifi/lpu.jpg">PREVIEW</button>
+            </div>
+            <div class="saas-card p-8 rounded-[2.5rem] relative overflow-hidden">
+                <h3 class="font-bold text-lg mb-1">Automata Theory</h3>
+                <p class="text-slate-400 text-[10px] font-bold uppercase mb-6">Infosys • 2025</p>
+                <button class="w-full py-3 bg-slate-900 text-white rounded-xl font-bold text-xs view-cert" data-img="certifi/info1.jpg">PREVIEW</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="certModal" class="fixed inset-0 bg-slate-900/80 hidden items-center justify-center z-50 backdrop-blur-sm">
+        <div class="relative max-w-3xl w-[90%]">
+            <button id="closeModal" class="absolute -top-10 right-0 text-white text-xl">✕</button>
+            <img id="modalImg" class="rounded-xl shadow-2xl">
+        </div>
+    </div>
+
+  <footer id="contact" class="max-w-6xl mx-auto px-6 py-16 text-center border-t border-slate-100 bg-black/40 backdrop-blur-sm rounded-t-[3rem] mt-12">
+    
+    <h3 class="text-green-600 text-2xl font-black tracking-tighter uppercase italic">
+        Rahul Ahammed
+    </h3>
+    
+    <p class="text-slate-500 mt-3 font-medium tracking-tight">
+        Building ideas with code & creativity
+    </p>
+    
+    <div class="flex justify-center gap-8 text-2xl mt-8">
+        <a href="https://github.com/ahammedrahul" class="text-slate-400 hover:text-slate-900 hover:-translate-y-1 transition-all duration-300">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/rahull1/" class="text-slate-400 hover:text-blue-600 hover:-translate-y-1 transition-all duration-300">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://www.instagram.com/" class="text-slate-400 hover:text-pink-600 hover:-translate-y-1 transition-all duration-300">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+
+    <div class="mt-12 pt-8 border-t border-slate-50/50">
+        <p class="text-slate-400 text-[10px] font-black uppercase tracking-[0.3em]">
+            © 2026 Rahul Ahammed • All Rights Reserved
+        </p>
+    </div>
+</footer>
+
+    <script>
+        setTimeout(() => { document.getElementById("intro").style.display = "none"; }, 1500)
+        const buttons = document.querySelectorAll(".view-cert"), modal = document.getElementById("certModal"), modalImg = document.getElementById("modalImg"), closeBtn = document.getElementById("closeModal");
+        buttons.forEach(btn => {
+            btn.onclick = () => {
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+                modalImg.src = btn.dataset.img;
+            }
+        })
+        closeBtn.onclick = () => { modal.classList.add("hidden"); }
+
+       
+    function filterSkills(category) {
+        const cards = document.querySelectorAll('.skill-card');
+        const tabs = document.querySelectorAll('.skill-tab');
+
+        tabs.forEach(tab => {
+            tab.classList.remove('active');
+            // Check if the tab's lowercase text matches the category
+            if(tab.innerText.toLowerCase().trim() === category.toLowerCase().trim()) {
+                tab.classList.add('active');
+            }
+        });
+
+        cards.forEach(card => {
+            const cardCategories = card.getAttribute('data-category').split(' ');
+            if (category === 'all' || cardCategories.includes(category)) {
+                card.style.display = 'block';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+
+    const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.remove('opacity-0', 'translate-y-10');
+            entry.target.classList.add('opacity-100', 'translate-y-0');
+        }
+    });
+}, { threshold: 0.2 });
+
+document.querySelectorAll('.edu-item').forEach(el => observer.observe(el));
+
+
+const texts = [
+  "B.Tech CSE Student",
+  "Full Stack Developer",
+  "React Developer"
+];
+
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+function type() {
+  if (count === texts.length) count = 0;
+
+  currentText = texts[count];
+  letter = currentText.slice(0, ++index);
+
+  document.getElementById("typing").textContent = letter;
+
+  if (letter.length === currentText.length) {
+    setTimeout(() => {
+      count++;
+      index = 0;
+      type();
+    }, 1500);
+  } else {
+    setTimeout(type, 80);
+  }
+}
+
+type();
+
+
+
+    </script>
+</body>
+</html>
